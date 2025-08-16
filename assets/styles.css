@@ -1,0 +1,230 @@
+    body {
+      margin: 0;
+      padding: ;
+    
+    } 
+
+
+.header {
+margin: 0;
+ width: 100% ;
+ height: auto;
+  /* //url('your-image.jpg'); Replace with actual image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+   
+   
+  display: flex;
+  flex-direction: column;
+
+ 
+   
+  
+
+
+   
+}
+
+.navbar {
+
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+}
+
+
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.header-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 469px;
+  height: 26px;
+  margin: 85px auto 0 auto; /* Top margin from Figma */
+  opacity: 1;
+}
+
+
+.nav-links {
+ 
+  list-style: none;
+  
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+ 
+  color: white;
+  text-decoration: none;
+  font-weight: 400;
+}
+ 
+.account-btn {
+  background-color: white;
+  color: #2F1893;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 80px;
+  
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.carousel-controls {
+  margin-top: 30px;
+  align-items: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background-color: white;
+  opacity: 0.4;
+  cursor: pointer;
+}
+/* Arrows */
+
+ 
+
+.dot.active {
+  opacity: 1;
+}
+
+.hero-arrows {
+  font-size: 2rem;
+  /*margin-top: 40px;*/
+   
+}
+
+.arrow {
+  
+  cursor: pointer;
+}
+
+
+/* Demo Version of Star */
+.content-page
+{
+/* Title 
+  background-image: url('contentbg.png'); /* //url('your-image.jpg'); Replace with actual image path 
+width : 1400px;
+  height: 540px;*/
+  position: absolute;
+width: 1400px ;
+ height: 540px; 
+ 
+  margin-bottom: 0;
+   
+ 
+
+ align-items: center;
+  justify-content: center;
+   
+ 
+}
+
+ .con2
+ {
+  /* Demo Version of Star */
+
+position: absolute;
+left: 20.93%;
+right: 20.86%;
+top: 30%;
+ 
+
+/* Heading / H2 Header */
+font-family: 'DM Sans';
+font-style: normal;
+font-size: 58px;
+line-height: 70px;
+/* or 121% */
+text-align: center;
+letter-spacing: -1px;
+
+/* Colors / White */
+color: #FFFFFF;
+
+
+ }
+
+/* Free Sample */
+.freetext{
+position: absolute;
+height: 26px;
+left: 45.21%;
+right: 45.14%;
+top: 107px;
+
+/* Text / Label */
+font-family: 'DM Sans';
+font-style: normal;
+font-size: 14px;
+line-height: 26px;
+/* identical to box height, or 186% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+/* Colors / White */
+color: #FFFFFF;
+}
+.con3
+{
+  /* Startup Framework co */
+
+position: absolute;
+left: 22.36%;
+right: 22.29%;
+top: 61.11%;
+ 
+
+/* Text / Article */
+font-family: 'DM Sans';
+font-style: normal;
+font-size: 18px;
+line-height: 28px;
+/* or 156% */
+text-align: center;
+
+/* Colors / White */
+color: #FFFFFF;
+
+mix-blend-mode: normal;
+opacity: 0.7;
+
+}
